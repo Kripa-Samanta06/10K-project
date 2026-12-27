@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Coaching Centre">
+  <rect width="64" height="64" fill="#114b36"/>
+  <rect x="10" y="48" width="44" height="6" fill="#e5a000"/>
+  <path d="M18 16h28v6H35v22h-6V22H18z" fill="#ffffff"/>
+</svg>

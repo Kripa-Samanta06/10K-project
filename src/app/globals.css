@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Prospectus flat design tokens — NO gradients, NO purple/blue-violet, NO blobs */
+  --color-paper: #ffffff;
+  --color-paper-tint: #f6f5f1;
+  --color-paper-subtle: #eeece6;
+  --color-ink: #181816;
+  --color-ink-muted: #4e4d47;
+  --color-rule: #d6d3cb;
+  --color-rule-strong: #181816;
+  --color-bottle: #114b36;
+  --color-bottle-dark: #0b3526;
+  --color-bottle-tint: #eef4f1;
+  --color-marigold: #e5a000;
+  --color-marigold-tint: #fcf6e3;
+  --color-danger: #8c2324;
+  --color-danger-tint: #fbf2f0;
+  --color-success: #114b36;
+  --color-success-tint: #eef4f1;
+
+  --font-heading: var(--font-archivo), var(--font-devanagari), var(--font-bengali), system-ui, sans-serif;
+  --font-body: var(--font-source-sans), var(--font-devanagari), var(--font-bengali), system-ui, sans-serif;
+}
+
+html {
+  background-color: #ffffff;
+  color: #181816;
+  font-size: 16px;
+}
+
+body {
+  background-color: #ffffff;
+  color: #181816;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clear WCAG 2.1 AA focus indicators */
+:focus-visible {
+  outline: 2px solid #114b36;
+  outline-offset: 2px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
